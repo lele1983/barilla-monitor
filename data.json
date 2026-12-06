@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T15:28:12.562Z",
+    "generatedAt": "2026-12-06T23:56:51.983Z",
     "pipelineVersion": "1.0.0",
     "sources": {
       "opensearch": false,
@@ -9,7 +9,7 @@
       "claude": false,
       "competitors": true
     },
-    "processingTimeMs": 10552
+    "processingTimeMs": 10536
   },
   "social": null,
   "news": [
@@ -636,11 +636,19 @@
   "competitors": [
     {
       "name": "Rummo",
-      "mentions": 15,
+      "mentions": 17,
       "socialMentions": 0,
-      "totalMentions": 15,
-      "shareOfVoice": 35.7,
+      "totalMentions": 17,
+      "shareOfVoice": 37,
       "posts": [
+        {
+          "type": "news",
+          "title": "Sport - La Pasta Rummo Accademia vince anche il big match con Pomigliano - Realtà Sannita",
+          "source": "REALTÀ SANNITA",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0V3RFJWcERkMkM1Wlowc1VMVlh3cWRRdnhobWlNNk9XRDR3ZUFjZ1h0MU9fYjhOcE5oNTk3UnVET0tnQWswb250YnFULWpxWDMwYWp1WG5hYjFUc2czTjZOcXBQWXhUSGZOTFNjUlBfUER6SzFHN0xYajBrUGt3bS1yNGpIUVFnOHNoUTN1RHg0YWhnaUR3djlFSlZUSUVPa1JQYVh2QzBLTHppWHEtLTJ2dw?oc=5",
+          "date": "2026-12-06T09:50:45.000Z",
+          "brand": "Rummo"
+        },
         {
           "type": "news",
           "title": "Pasta Rummo Accademia, sette su sette e primato solitario - Sannio Sport",
@@ -651,18 +659,18 @@
         },
         {
           "type": "news",
-          "title": "A Boston edizione 2026 di Pasta Night, studenti italiani si sono cimentati ai fornelli - ANSA",
-          "source": "ANSA",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNOUx3QTU0VnJQYXhrNEczOVVqZE5XMmVJWnZjNzRvN0lwZnVjUTd1eHZkSjZta2gxT01KcmNuV2laLUtEX011SW1WSVhXQ0RfYjhyYzF5RjEzamd4NjFVVmRkRXRMQS1XUWpRQmFYRHYyTXFUQmdITHhfTzhpVXRHZzFETjdIQWpJYmRyaHJQUFFMTDlEWHI2M2VmN2RhZjVyTXRTWkpHcTZGM0JHM2hGY21Rc3hSa2taMUg0UWVsdzdTQ1JQMkdscXhaWXIwZnZpeTk3M2l6bHAxT3VpSHZoNUNWU2tCbi1GSlhkazdOMldaYnJDTE9DVUlqTnhPZ3Y5b3RVcVdnRXYzaUo5b2pNcWl4VV94Qm1iZ0lkUHVTX0tfOEoyb2fSAasCQVVfeXFMUGFPUF9XNlh3Vk9MQmRGQ0dCanktdzZNcmxYbnJRT3dGMjNPRDhFWUY1dTJJcnk0WWVVcUxRZGJhUk1DdDJUMTFiaTNzSXJ6SXpNejYwb0dZa3c2YTdzdzZJVUtsUEZvMEpoRTRraUgwRDdMNFRxZmFXUjJ0Z01mUy1sSU01VlhYT2c0WmNVc3Jza2pmM0VDNTFnc3R3YXg1QnJvbTV6alRkcDdBSC13eFhCZHpQM3R3SkZtN1F2NDQtdWpUQlZOdEZTbmJicmJ3X1FUeDV5YzNRRXZtZWFRWlFGYzg0cENUcTY4WkMxN1EyMHBrMlFldlZzWmVPbjVscFZQaF92LXU0UllhSTh5VFUxUzFIdGdpRU5PdWZQUnJTSV8xNG9xXzZ1U1E?oc=5",
-          "date": "2026-11-30T12:34:00.000Z",
+          "title": "La Pasta Rummo Accademia vince anche il big match con Pomigliano - Virgilio",
+          "source": "VIRGILIO",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN28xLXFvZmZFSE41YnhDS3BNOE03c1dTcVVySGdVOWREYTVqOVUwbEJQMTJEaFAxc2tOSG1KOEd0Z01vWEFBYklYQXdDNUJ6bU5pdTFveHd2MFNsRWo4U0dfM3RpMzZUTXVyVWVYQjhtVHlCQlU0c01NRjRQNVJ1dFZQSjJRRW9RNjYzU1lBcUJBMmR4dGxiS3J1Rm9YNWtJQ0ZrOWJTZXYybFNHeEZFZVZjZnA1WG1LSjUtTnNkaEhNN2lBZGptUUtJTE43Z9IB0wFBVV95cUxQMUFBck9QOE1DQVBZcDMxQkMyaDdIdWtjXzRnbWlEQmdHZzRPY3ZwOE1aQW4zWkZUNVR1TlE0bmNSMF9JYkd6Uy1VMHNTT1UxZUg2Nk1xWC1DeHJobFdaUzR3VjVFLTRmNjNvck1uSFduZkhrc3Z6WmxZLXJKSkRqdGN3WVB1ZXVOYWlBVnItNWk1b3BVZWRybGxzWG9IOE9EaDdmZ2xiQ3NvY0UyUDA3SG9CSlN3YUljNEZHMTlYZ19rVm9yNWZKMFA3VGtQVG40cUtv?oc=5",
+          "date": "2026-12-06T19:02:00.000Z",
           "brand": "Rummo"
         },
         {
           "type": "news",
-          "title": "Volley, la Pasta Rummo Accademia vince anche il big match con Pomigliano: ottava vittoria consecutiva - NTR24 Sport",
-          "source": "NTR24 SPORT",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejBLZ3lVQjdDeXNWOXlNRk5fZjZQbzY3eGw3ZnFfenk2VmktSmIyemlVOVBrOEd1M25WQTc3b0JDdDdEa01EUkxJVXBraDNvQmNXN0t6T1hZZW9Ta1VEU0xNdlJkUHhWQUNYWTBncFBJNlR1NWlpTDBNUnN2UV9GY29nSWFzbG9DX3RrLXdSNkhhU3pFNXRjbDZGRFZ1RndEWG85UGlKVWdveXVJRDA0RktmR09pb0xzWnRid2xZWGo2bHZjV0p6ZlF5WF9UeUk?oc=5",
-          "date": "2026-12-06T07:39:08.000Z",
+          "title": "A Boston edizione 2026 di Pasta Night, studenti italiani si sono cimentati ai fornelli - ANSA",
+          "source": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNOUx3QTU0VnJQYXhrNEczOVVqZE5XMmVJWnZjNzRvN0lwZnVjUTd1eHZkSjZta2gxT01KcmNuV2laLUtEX011SW1WSVhXQ0RfYjhyYzF5RjEzamd4NjFVVmRkRXRMQS1XUWpRQmFYRHYyTXFUQmdITHhfTzhpVXRHZzFETjdIQWpJYmRyaHJQUFFMTDlEWHI2M2VmN2RhZjVyTXRTWkpHcTZGM0JHM2hGY21Rc3hSa2taMUg0UWVsdzdTQ1JQMkdscXhaWXIwZnZpeTk3M2l6bHAxT3VpSHZoNUNWU2tCbi1GSlhkazdOMldaYnJDTE9DVUlqTnhPZ3Y5b3RVcVdnRXYzaUo5b2pNcWl4VV94Qm1iZ0lkUHVTX0tfOEoyb2fSAasCQVVfeXFMUGFPUF9XNlh3Vk9MQmRGQ0dCanktdzZNcmxYbnJRT3dGMjNPRDhFWUY1dTJJcnk0WWVVcUxRZGJhUk1DdDJUMTFiaTNzSXJ6SXpNejYwb0dZa3c2YTdzdzZJVUtsUEZvMEpoRTRraUgwRDdMNFRxZmFXUjJ0Z01mUy1sSU01VlhYT2c0WmNVc3Jza2pmM0VDNTFnc3R3YXg1QnJvbTV6alRkcDdBSC13eFhCZHpQM3R3SkZtN1F2NDQtdWpUQlZOdEZTbmJicmJ3X1FUeDV5YzNRRXZtZWFRWlFGYzg0cENUcTY4WkMxN1EyMHBrMlFldlZzWmVPbjVscFZQaF92LXU0UllhSTh5VFUxUzFIdGdpRU5PdWZQUnJTSV8xNG9xXzZ1U1E?oc=5",
+          "date": "2026-11-30T12:34:00.000Z",
           "brand": "Rummo"
         },
         {
@@ -683,26 +691,18 @@
         },
         {
           "type": "news",
+          "title": "Convitto Giannone di Benevento, Parisi plaude alla nomina di Ilaria Caturano - Fremondoweb",
+          "source": "FREMONDOWEB",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0RtWEJiSGp2TGNoZVl4bC1FNzlybkE4aE1hajktaU9QTzNTUTJPaFhVTEcybEhDQjhpdEhmcmJDdFRselp1R19jVWJjNXlrWXI0aTRlVmNTMWZpNmR2a0lnUUdvajBFMmdwVUFuOERGVEhVU0hoeTZKdG5Td3NERlZQZnN3c1NnVkM5dkhZSmVSWE1EUFI3VjhpNm5yNDFmX19FcTFEMHItQUY4U2FmNFl5cThScVpjdWdZ?oc=5",
+          "date": "2026-12-06T20:12:04.000Z",
+          "brand": "Rummo"
+        },
+        {
+          "type": "news",
           "title": "Pallavolo Serie C femminile | la Pasta Rummo Accademia batte in rimonta il Pomigliano - Zazoom Social News",
           "source": "ZAZOOM SOCIAL NEWS",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS204S3kzSXNOSlF0ZFh3R0dsOTBmS0RvYUVtWjZXd0wyaDZqWVdacHZVUV9Ndk1aV1JnZDBhQ2hxUHdmQlFjRGg5bW1uVzNiTlNwdENUMnNhaU83aUxlQ0RlbHBuUzRpOUUxRkh4aDhlbXJjYllkeUtPZDRvd29kMkpkbjhfMDJ1SC1YVS00b1A1Qk1jYlpQRlVPWDhlVnljSWREOVhxeE1JaEVSVWI0dEEwTm5FRGhTa1BUTHM4VHpHTkVi?oc=5",
           "date": "2026-12-06T07:18:13.000Z",
-          "brand": "Rummo"
-        },
-        {
-          "type": "news",
-          "title": "Il Santo del giorno 6 dicembre: San Nicola di Mira - Fremondoweb",
-          "source": "FREMONDOWEB",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDVyV3ZlTHEwaVdqZTdUS2dqQzBlcW1yekw1R0tLNnJvX2ZLR205Z3AtOVBxVkliN0xzRVhzeWlkb2Fvb3BodU9qSXdpTE43V25SdFA4MXFpdGFNaDBGOEw3QnV3S1FOcFlWQl93eXNjazFCUUxNdVNIY2hlLWNkVjY4aXVxUnRsRXltQjVMSnlUTDVSR3Y1d2FKYw?oc=5",
-          "date": "2026-12-05T23:33:21.000Z",
-          "brand": "Rummo"
-        },
-        {
-          "type": "news",
-          "title": "Serie C femminile la Pasta Rummo Accademia vince a Casagiove e conquista la vetta solitaria - Zazoom Social News",
-          "source": "ZAZOOM SOCIAL NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ290RDBCSXQ2VDlPNTFaQVA4VXYxUEcxM3Jjblg2X3Jud19WYTVmbVNQVVNaRHJ1OXAzVGNLM0sweEl0aG1oTjBuM1NUTm90ZkNpX0dwQ2JEYV9jd09VWGk3WThSZWdsSGtNZ3BaYWVrSmJuaTdMODFEUS1fUE1CaEYxNDFkSHhzNWxwcnVYVVV5Q0hXeTNfVlpPTjFwdlVWQjNfVnExTEw5R3dYLUFkWUZfb1IyMDloMm54cElfNTJnaXIwSlk0Q3BicHpiQmc?oc=5",
-          "date": "2026-11-29T20:19:02.000Z",
           "brand": "Rummo"
         },
         {
@@ -723,10 +723,18 @@
         },
         {
           "type": "news",
-          "title": "Ordine dei Medici di Benevento in piazza a Roma per difendere il Servizio Sanitario Nazionale - Fremondoweb",
+          "title": "Frana in contrada Ripazecca a Benevento, tavolo tecnico con Mastella sulle misure urgenti - Fremondoweb",
           "source": "FREMONDOWEB",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObWFkTlpsUTJULXBTRDZtcHI1OWNUeV9nOGo4bFBrT0xfb19rcUZyV1N2bkF0aC1mcXF2WVVSR2JaLXBaQXhyLV9rZ2VHaGpDc3E4QUUwN29qN1NFSVM4X1d2MU1GdWdBWWdZUFZKQXFLNjhRQWdSWEV5WUloRmtaOE0yazN4ekNLaVNfOV9XcWNJWGlwMWRTT2RkTDd3V1FYRV9vTmpQLWJYTWtQNzlzVUxfRUxsNFV0RUZjVmR2dkRSem42VUg4ZUtKV2pIbTJHdXA4?oc=5",
-          "date": "2026-12-06T07:18:51.000Z",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNXI0cXEtcmNRTE9RVmxWbmdwamgtWk9lVWlKSFRsUXNDNWdiX2djT3l6Vzh3VXJkdzRneXM4ajk1ZXFiclcyN3gwU0U1OVBPTHdSeWRnYjZVUWRjakJfV0pob1dNeXJlVDFackJfUWtFMV8wSzVsUEdmbjBSSk5UbVh3VktkaWhVQ2hMamIwVVhIOFVreHR4V2taNFh4aVJDdHZqRmxTZ1ZuYWw4TDY1UlhOYWp5ZFNSN3ZSUXc2UXZnZFFTaWlPdkROZHg?oc=5",
+          "date": "2026-12-06T07:38:58.000Z",
+          "brand": "Rummo"
+        },
+        {
+          "type": "news",
+          "title": "Guardia Sanframondi, al Castello Medievale \"Menti libere\" e \"Rock sotto l’albero\" - Fremondoweb",
+          "source": "FREMONDOWEB",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1MwWGxBWlRQTDJwNU8zTzI1RWxITjhOcW5kOG9PWXdhejQybGtUd1lCQUFnY0VHUjFxdzhQTlc2ZmVqbl9ZVnQ2djNoWEtyNE5aeUZjaUF3Q3F0MmdVa0R5Tm90TnE4TDhLYVB0QWM2a3gxX2xaRzllU2VMUG5BNndYdnlpQklKbjAyZFBia1RHaDhmd0JnT2RWaGRlRGkyRHFTSVg0ZnBGMkNQeGNDZnpNWVpkRDNUNDlTNndBbw?oc=5",
+          "date": "2026-12-06T20:27:07.000Z",
           "brand": "Rummo"
         },
         {
@@ -739,18 +747,26 @@
         },
         {
           "type": "news",
-          "title": "Frana in contrada Ripazecca a Benevento, tavolo tecnico con Mastella sulle misure urgenti - Fremondoweb",
+          "title": "Premio TRIA 2026 a Benevento, otto premiati a Palazzo Paolo V - Fremondoweb",
           "source": "FREMONDOWEB",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNXI0cXEtcmNRTE9RVmxWbmdwamgtWk9lVWlKSFRsUXNDNWdiX2djT3l6Vzh3VXJkdzRneXM4ajk1ZXFiclcyN3gwU0U1OVBPTHdSeWRnYjZVUWRjakJfV0pob1dNeXJlVDFackJfUWtFMV8wSzVsUEdmbjBSSk5UbVh3VktkaWhVQ2hMamIwVVhIOFVreHR4V2taNFh4aVJDdHZqRmxTZ1ZuYWw4TDY1UlhOYWp5ZFNSN3ZSUXc2UXZnZFFTaWlPdkROZHg?oc=5",
-          "date": "2026-12-06T07:38:58.000Z",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdzd0ZG1lbWhtaHI3Mi1vMUVIOFJzUFdFWUJmUGZmTXNFd0ZkdnhtR1BCQk02cnZmRG1zOWR6cEl4OW5ZWFRWV3E5MEoyT3REcDdrdHJSdXN5aWZGTzMzTlZabEkxNGFSUzB6RWxwTFhZLU5xQllkR3psQ3JwVGhvbVZUd3FhaDR5OUV6cEZDV2Q0TDMyRk9JNkRxbnhUamh6LV9PLTRsVQ?oc=5",
+          "date": "2026-12-06T19:59:52.000Z",
           "brand": "Rummo"
         },
         {
           "type": "news",
-          "title": "Nasce ArchæoSannio: il Festival rilancia la storia dei Sanniti tra Abruzzo, Molise e Campania - Fremondoweb",
+          "title": "Il Santo del giorno 6 dicembre: San Nicola di Mira - Fremondoweb",
           "source": "FREMONDOWEB",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSDZWckwwbkxxUzIwVHdiRVNsOFFya1BkQ3l2dlpLSE9WbEQxU1IzUmNzajl2a0xScE13UWtLQUVkZmhZR1dEemplLXFJUTc2cDg2cjZiSGZIWFh2LUt1dmFVeHN3RVdXNzdnM2VjOUxHemhUZEMzV1kyVWdNdnFKZkdiMzRnaDI4dGJESm5WUlJTX19YZHp4LVBfN3hXOXdrVzNrc2t4Tko1c01pUlhEd2czTXRzUEVxRy1VR2MwdlBfYk5iQkRqUkhsc2R5YUg1enc?oc=5",
-          "date": "2026-12-05T09:46:23.000Z",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDVyV3ZlTHEwaVdqZTdUS2dqQzBlcW1yekw1R0tLNnJvX2ZLR205Z3AtOVBxVkliN0xzRVhzeWlkb2Fvb3BodU9qSXdpTE43V25SdFA4MXFpdGFNaDBGOEw3QnV3S1FOcFlWQl93eXNjazFCUUxNdVNIY2hlLWNkVjY4aXVxUnRsRXltQjVMSnlUTDVSR3Y1d2FKYw?oc=5",
+          "date": "2026-12-05T23:33:21.000Z",
+          "brand": "Rummo"
+        },
+        {
+          "type": "news",
+          "title": "Ordine dei Medici di Benevento in piazza a Roma per difendere il Servizio Sanitario Nazionale - Fremondoweb",
+          "source": "FREMONDOWEB",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObWFkTlpsUTJULXBTRDZtcHI1OWNUeV9nOGo4bFBrT0xfb19rcUZyV1N2bkF0aC1mcXF2WVVSR2JaLXBaQXhyLV9rZ2VHaGpDc3E4QUUwN29qN1NFSVM4X1d2MU1GdWdBWWdZUFZKQXFLNjhRQWdSWEV5WUloRmtaOE0yazN4ekNLaVNfOV9XcWNJWGlwMWRTT2RkTDd3V1FYRV9vTmpQLWJYTWtQNzlzVUxfRUxsNFV0RUZjVmR2dkRSem42VUg4ZUtKV2pIbTJHdXA4?oc=5",
+          "date": "2026-12-06T07:18:51.000Z",
           "brand": "Rummo"
         },
         {
@@ -764,11 +780,124 @@
       ]
     },
     {
-      "name": "Garofalo",
-      "mentions": 10,
+      "name": "Barilla",
+      "mentions": 13,
       "socialMentions": 0,
-      "totalMentions": 10,
-      "shareOfVoice": 23.8,
+      "totalMentions": 13,
+      "shareOfVoice": 28.3,
+      "posts": [
+        {
+          "type": "news",
+          "title": "Proiezoine del GP di Abu Dhabi, ultima gara del mondiale di Formula 1 2026 - Comune di Imola",
+          "source": "COMUNE DI IMOLA",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQW1NM2tHczhhYXc1UXowcHR5cjJRSjlheF9wM1U4U0theEt0SWF1dHVhVkFrdHdkZUtoeVdoSDJxRmRpdmpfS0dMTFFub1JaRmVaNkpSRngyLWZzQ241NlZHZ2JEcDVJSzNSbl81ckQ1UjBocVlCNm1TU2c2ZzBoSnlNT09WRHdEakFocm1kVUlkSGs5QW15Q0x6YlhfbVhTcXJVQWs5OTAwaTBEalJiRnpqUWQzLVI1MnNpOVJWV1JPWFlja3E0cw?oc=5",
+          "date": "2026-12-01T01:46:00.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Barilla presenta una cucina pronta in un’ora per i volontari della Colonna Mobile - Foodaffairs.it",
+          "source": "FOODAFFAIRS.IT",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQng1SWhjdnRXZ1Y1eF9oN2wwck4yVlBZRmkyZ05Jc1dKSU5ZODN6THRrb19wNzhrRENZLWZCYXlDWFhKSVJGMzhrdWFWaF9QYmkyUDVkeExBZmxIdjNKbXRDRUxnTlIzRU5ucDkyNDEtT2lzVkNkOGVTUW5DSUswaWM1T3BVV0FoUEUxVkEySlUtNm14bmFwREVvSEJKNTVTZkhJdjdmalpYMFZOUk0tcGpSQjVhMEoycG9F?oc=5",
+          "date": "2026-12-04T12:01:33.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Barilla e Protezione civile, un anno di esercitazioni e solidarietà - ParmaToday",
+          "source": "PARMATODAY",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1JZUEprbldPM0N2NVJ6MWJrRTFvZTlyd2JrSFA2UlFKU3RDZWd3WlRleWVEZi1mcE5aNlFRQ2lGN04zdVc0dTl0NXNrRlZQTHJ5c0JacnRkVFVTb2IxRi1IaUJsdXlsdVRYVm54QV9hd05tdjV4NWVQbmt1ck5vMFRUSWV6ai0wdDI2SlFBY1E1M2RMSXJaZ2pCb3ZsZVdIN20xMDdjZ2x0UFE?oc=5",
+          "date": "2026-12-04T10:46:15.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "A Düsseldorf e in casa di Piero Barilla - L'Amico del Popolo",
+          "source": "L'AMICO DEL POPOLO",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeU1fazlYckQxbGVlU1lGSzBMc3UzRlBSbE0ydU1ycUZvNkRTVERaUUNQUUFySVBWdl8xVTNtakpCZFowMEt2NUVwV1VwcmRVaVNlSzR1SkNKc2dDRU5FQkJuSXlwb3Fxck5nejMwT21JY0NFNnc4WWJ2aFZTeE5Rb3FRWFVxRFVk?oc=5",
+          "date": "2026-12-03T15:18:21.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Season Finale Abu Dhabi GP in IMOLA - Autodromo di Imola",
+          "source": "AUTODROMO DI IMOLA",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NTDRKMTZYamU3c2ltNXhnUjJBUVRDTURPbmpDZXNSTVVfb05lWGRSVlMtWm5FZ01DcWFvZ3RNeW91SGZHTUFkQkc0emg0Y1NyV3FVdjRpX2dhV3pYMm85UHJ6MGJ2R3dvb1JmS0ItZ1hxeVpwRmdQeElaOHo?oc=5",
+          "date": "2026-11-30T14:03:38.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Heineken, Barilla e Crai tra i progetti premiati allo Smart Retail Award - HorecaNews",
+          "source": "HORECANEWS",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT3gyR1o5clRwZmdZbGtuaTFYOFBIVzRsdVlfeExxZTJFbkxvNkRzMnBEcUZfLXVPbm1fc2c4U3UyWHFMcTlIS0twZmd4ZVA4dmtlZTFadkd2cTVST3lZaWJSU1BNeTBNTXp5OXhYNXBZM3VXZ25RYXhDYzZKZUNKVEpVdU16RjhMU1ZaR1ljdFRsbWtBOEZWTQ?oc=5",
+          "date": "2026-12-04T15:16:00.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Volontariato, Barilla e Protezione Civile di Parma: un anno con i volontari della Colonna Mobile d’Emergenza - La Gazzetta del Mezzogiorno",
+          "source": "LA GAZZETTA DEL MEZZOGIORNO",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0VXNm9xMEQyemlPYWFLM2xjRHludEkyWWdKS1hPUzEwcS0yOXY4N3VNZGFRVExKTHEteXZvWmF3UWVWYUM1TW9aZk9VWFZubVczVS1VOWxtQ0wyT3hpUnloTmdSOUZ1djBMaUdfS19JZTNPWi1wUUFidmlfOEFyT0x6UXhyVW96N2RHYUk2alBOLXVtLVZDcWk2bTF6SEFoeEVodTBjUW9OTkIzak1uZVUwNERESTIzMTNTOHNOU0dBcDJCNnpOcE1RX1VMdkltTjBDbDAwZnM2VnphZ2dKTEJzMEQyaXZ4eFJsSmRKRXhudmh6T21JWmUwTUItNFdYb3hF0gGDAkFVX3lxTE9HRVc2b3EwRDJ6aU9hYUszbGNEeW50STJZZ0pLWE9TMTBxLTI5djg3dU1kYVFUTEpMcS15dm9aYXdRZVZhQzVNb1pmT1VYVm5tVzNVLVU5bG1DTDJPeGlSeWhOZ1I5RnV2MExpR19LX0llM09aLXBRQWJ2aV84QXJPTHpReHJVb3o3ZEdhSTZqUE4tdW0tVkNxaTZtMXpIQWh4RWh1MGNRb05OQjNqTW5lVTA0RERJMjMxM1M4c05TR0FwMkI2ek5wTVFfVUx2SW1OMENsMDBmczZWemFnZ0pMQnMwRDJpdnh4UmxKZEpFeG52aHpPbUlaZTBNQi00V1hveEU?oc=5",
+          "date": "2026-12-04T11:50:01.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Festa a PastAut per i 2.200 piatti serviti in sette mesi - Il Giorno",
+          "source": "IL GIORNO",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JelU5UGZqN1Vfb2lVVENoY21JamtNaHFCSC1mNXFfTE5NOGhvbEFFd2lKWWw3NDV3M2lVQUdMbDhpLVJlc2V5cHNWcXFLeVkwY2pMM0FPaHVMWG1IZHBIYUtfei1wbi1rWEU2T3Nza3hSY2R2bGN5Nw?oc=5",
+          "date": "2026-12-01T05:14:44.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "L’ultima sfida di Kimi: maxischermo gratuito all’Autodromo di Imola - Emme24",
+          "source": "EMME24",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWNEeHBCTFpOMGprc3dCbExIMFdUR0FjNzQwV0FUY2pYX2xaOWpNOV9JUlZVMTFOOGVWd2w3TllvSDNCV0F6VERYZ0Ywc1lHRnk4aWFFYzdLbi1NNDFKRGxiTE83RWZjbHpzZGo0Um0yRzEtZkduRG85cGZ4czNHRG5hRkdYRGtrNzhkVTBlNk1HdDY4UllyeA?oc=5",
+          "date": "2026-12-02T12:48:24.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Barilla, con PizzAut festeggiamo il primo anniversario di PastAut - Adnkronos",
+          "source": "ADNKRONOS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUYyZnVhWkY3Q3R3anNtZ3NsQU0yRlQzTU9nQW5uWkpIN3cyQ2JCVHEtZXE0NG44TVBEVFV5UzUyOEFCRWxqaFpXMWtJbFRCSnl5X0w0cFIyNndobnJzNktFWWIxUXlSY18zNDVCQ1BHMG1DWEU3cDFmWTFLbG9MZU5NUl9aalFDR1dIMVdBY3JSZzdvRHdQeE01aHUtdUpKamJIdEdnN3FFTGVVMERTYkRyeWF3N09rakFobVJ3?oc=5",
+          "date": "2026-11-30T10:46:00.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Pandoro Caffarel, Daniele Mascia e Pandorino Artisia by Barilla: tre novità per il Natale 2026 - VISTO TV",
+          "source": "VISTO TV",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWhRVkFYc0pJeXR6OXRjM2x1ejk1TW1nVkhXT3Q5OGJFY1ExaEhjbEs0anRhcjhYR2xMMUJJQkh1TmZYSGpHdzRuXzVlU2RPN3UxWWFrMTBreENKYUFTWU9ueHhtZFlWZ0FVOUhuNnJQeHVFWklPTV9XNFFSRm96U3lzMkhSRUlEdENwMG9OMA?oc=5",
+          "date": "2026-12-01T16:03:51.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Volantino Decò dal 4 dicembre 2026, offerte e magia del Natale - Anteprima Volantino",
+          "source": "ANTEPRIMA VOLANTINO",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWmZGck52MDJxdUk2NkR3T0Fvekw4amlyT0FsRjV5X3BLMHN3MFVza2RobHFESjBxU2IxQm9YcmJQZEptNDQyem1zdEJUcGgyTFVzeHl5NEc2VVpETFFuVVBGSFNPUXZhRGY1cERtT2UzOWpJLVV1cEhxRTlkYVY4czBn?oc=5",
+          "date": "2026-12-04T08:30:00.000Z",
+          "brand": "Barilla"
+        },
+        {
+          "type": "news",
+          "title": "Volantino Iper La Grande I dal 4 dicembre 2026, offerte e cashback - Anteprima Volantino",
+          "source": "ANTEPRIMA VOLANTINO",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbTFMdHVIeUFaMnZHTV82a3BWN19IcU01VGt5Z0VJeHZlaWhNU3VyNWFMMU4yQ2c2c0ZORHQ4MGtJYkMzQlpKcXNwMXhONWVTOF9HMDZVWTFLUzlqTmY4bzJKME1TbHFrWGJxdGNMWUE1ajdYQm9XcTMtOGFLeElZYnFlR05CczNDVWRUME50bW10UQ?oc=5",
+          "date": "2026-12-05T08:30:00.000Z",
+          "brand": "Barilla"
+        }
+      ]
+    },
+    {
+      "name": "Garofalo",
+      "mentions": 9,
+      "socialMentions": 0,
+      "totalMentions": 9,
+      "shareOfVoice": 19.6,
       "posts": [
         {
           "type": "news",
@@ -776,14 +905,6 @@
           "source": "VANITY FAIR ITALIA",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMkpzN1dkSGl1d3o0d0ExLTB6VlFtWExxdHVXU18yWlp2ekNTRDhUQ1JUUnhZWC1GSVo2WE9Td1kzWWZTaHFiUDY1Vkk3VjhuYkJaVlU5SjEyMENfeElkdGxiN3N0SHdvbXktR0s0Y1Jhb210ZHVlZjBCUm9EeGFEOXp3?oc=5",
           "date": "2026-12-03T05:30:00.000Z",
-          "brand": "Garofalo"
-        },
-        {
-          "type": "news",
-          "title": "108 / 111 - La pasta di Gragnano in edizione natalizia - Dove Viaggi",
-          "source": "DOVE VIAGGI",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMV93SXVWaXhSZHpVODdtNlZFT1F6VGpxd05lcU5uQmdSYVJwZnd1SjItSDZ1aTJ3aGo4M05NVGdydkJSSThta2taZk1ZRENVdzVNaTI2Y0xiWElaaGVSS0VwT0FKZzJxOThQU25lZzgwZUc1czkzci1ZQmVFVER5MU15Uk9rc1FqcGc3aVZJYw?oc=5",
-          "date": "2026-12-01T08:00:25.000Z",
           "brand": "Garofalo"
         },
         {
@@ -853,92 +974,11 @@
       ]
     },
     {
-      "name": "Barilla",
-      "mentions": 9,
-      "socialMentions": 0,
-      "totalMentions": 9,
-      "shareOfVoice": 21.4,
-      "posts": [
-        {
-          "type": "news",
-          "title": "Barilla, con PizzAut festeggiamo il primo anniversario di PastAut - Adnkronos",
-          "source": "ADNKRONOS",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUYyZnVhWkY3Q3R3anNtZ3NsQU0yRlQzTU9nQW5uWkpIN3cyQ2JCVHEtZXE0NG44TVBEVFV5UzUyOEFCRWxqaFpXMWtJbFRCSnl5X0w0cFIyNndobnJzNktFWWIxUXlSY18zNDVCQ1BHMG1DWEU3cDFmWTFLbG9MZU5NUl9aalFDR1dIMVdBY3JSZzdvRHdQeE01aHUtdUpKamJIdEdnN3FFTGVVMERTYkRyeWF3N09rakFobVJ3?oc=5",
-          "date": "2026-11-30T10:46:00.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Proiezoine del GP di Abu Dhabi, ultima gara del mondiale di Formula 1 2026 - Comune di Imola",
-          "source": "COMUNE DI IMOLA",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQW1NM2tHczhhYXc1UXowcHR5cjJRSjlheF9wM1U4U0theEt0SWF1dHVhVkFrdHdkZUtoeVdoSDJxRmRpdmpfS0dMTFFub1JaRmVaNkpSRngyLWZzQ241NlZHZ2JEcDVJSzNSbl81ckQ1UjBocVlCNm1TU2c2ZzBoSnlNT09WRHdEakFocm1kVUlkSGs5QW15Q0x6YlhfbVhTcXJVQWs5OTAwaTBEalJiRnpqUWQzLVI1MnNpOVJWV1JPWFlja3E0cw?oc=5",
-          "date": "2026-12-01T01:46:00.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Barilla e Protezione civile, un anno di esercitazioni e solidarietà - ParmaToday",
-          "source": "PARMATODAY",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1JZUEprbldPM0N2NVJ6MWJrRTFvZTlyd2JrSFA2UlFKU3RDZWd3WlRleWVEZi1mcE5aNlFRQ2lGN04zdVc0dTl0NXNrRlZQTHJ5c0JacnRkVFVTb2IxRi1IaUJsdXlsdVRYVm54QV9hd05tdjV4NWVQbmt1ck5vMFRUSWV6ai0wdDI2SlFBY1E1M2RMSXJaZ2pCb3ZsZVdIN20xMDdjZ2x0UFE?oc=5",
-          "date": "2026-12-04T10:46:15.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Barilla presenta una cucina pronta in un’ora per i volontari della Colonna Mobile - Foodaffairs.it",
-          "source": "FOODAFFAIRS.IT",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQng1SWhjdnRXZ1Y1eF9oN2wwck4yVlBZRmkyZ05Jc1dKSU5ZODN6THRrb19wNzhrRENZLWZCYXlDWFhKSVJGMzhrdWFWaF9QYmkyUDVkeExBZmxIdjNKbXRDRUxnTlIzRU5ucDkyNDEtT2lzVkNkOGVTUW5DSUswaWM1T3BVV0FoUEUxVkEySlUtNm14bmFwREVvSEJKNTVTZkhJdjdmalpYMFZOUk0tcGpSQjVhMEoycG9F?oc=5",
-          "date": "2026-12-04T12:01:33.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Volontariato, Barilla e Protezione Civile di Parma: un anno con i volontari della Colonna Mobile d’Emergenza - La Gazzetta del Mezzogiorno",
-          "source": "LA GAZZETTA DEL MEZZOGIORNO",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0VXNm9xMEQyemlPYWFLM2xjRHludEkyWWdKS1hPUzEwcS0yOXY4N3VNZGFRVExKTHEteXZvWmF3UWVWYUM1TW9aZk9VWFZubVczVS1VOWxtQ0wyT3hpUnloTmdSOUZ1djBMaUdfS19JZTNPWi1wUUFidmlfOEFyT0x6UXhyVW96N2RHYUk2alBOLXVtLVZDcWk2bTF6SEFoeEVodTBjUW9OTkIzak1uZVUwNERESTIzMTNTOHNOU0dBcDJCNnpOcE1RX1VMdkltTjBDbDAwZnM2VnphZ2dKTEJzMEQyaXZ4eFJsSmRKRXhudmh6T21JWmUwTUItNFdYb3hF0gGDAkFVX3lxTE9HRVc2b3EwRDJ6aU9hYUszbGNEeW50STJZZ0pLWE9TMTBxLTI5djg3dU1kYVFUTEpMcS15dm9aYXdRZVZhQzVNb1pmT1VYVm5tVzNVLVU5bG1DTDJPeGlSeWhOZ1I5RnV2MExpR19LX0llM09aLXBRQWJ2aV84QXJPTHpReHJVb3o3ZEdhSTZqUE4tdW0tVkNxaTZtMXpIQWh4RWh1MGNRb05OQjNqTW5lVTA0RERJMjMxM1M4c05TR0FwMkI2ek5wTVFfVUx2SW1OMENsMDBmczZWemFnZ0pMQnMwRDJpdnh4UmxKZEpFeG52aHpPbUlaZTBNQi00V1hveEU?oc=5",
-          "date": "2026-12-04T11:50:01.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Festa a PastAut per i 2.200 piatti serviti in sette mesi - Il Giorno",
-          "source": "IL GIORNO",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JelU5UGZqN1Vfb2lVVENoY21JamtNaHFCSC1mNXFfTE5NOGhvbEFFd2lKWWw3NDV3M2lVQUdMbDhpLVJlc2V5cHNWcXFLeVkwY2pMM0FPaHVMWG1IZHBIYUtfei1wbi1rWEU2T3Nza3hSY2R2bGN5Nw?oc=5",
-          "date": "2026-12-01T05:14:44.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Pandoro Caffarel, Daniele Mascia e Pandorino Artisia by Barilla: tre novità per il Natale 2026 - VISTO TV",
-          "source": "VISTO TV",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWhRVkFYc0pJeXR6OXRjM2x1ejk1TW1nVkhXT3Q5OGJFY1ExaEhjbEs0anRhcjhYR2xMMUJJQkh1TmZYSGpHdzRuXzVlU2RPN3UxWWFrMTBreENKYUFTWU9ueHhtZFlWZ0FVOUhuNnJQeHVFWklPTV9XNFFSRm96U3lzMkhSRUlEdENwMG9OMA?oc=5",
-          "date": "2026-12-01T16:03:51.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Barilla e Protezione Civile: un anno di volontariato a Parma - V-news.it",
-          "source": "V-NEWS.IT",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR2R0SFROa1BQaFZBeE81TUphQ3JaTzZLSGFpM0hBS2pHWXR2b3FZb2Y5QTNRQnpiNm5fYW9yYWZFMWcxUm1uaFloU0VKV29MX1NabF9CNnpRX3JWQzg4dHlsOXJwdzRkZHhFUk9ocUJMU0Z6Z1ZzbV9UUHZ4VlVzNFhrbGxLZENGdlE?oc=5",
-          "date": "2026-12-04T12:04:07.000Z",
-          "brand": "Barilla"
-        },
-        {
-          "type": "news",
-          "title": "Volantino Decò dal 4 dicembre 2026, offerte e magia del Natale - Anteprima Volantino",
-          "source": "ANTEPRIMA VOLANTINO",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWmZGck52MDJxdUk2NkR3T0Fvekw4amlyT0FsRjV5X3BLMHN3MFVza2RobHFESjBxU2IxQm9YcmJQZEptNDQyem1zdEJUcGgyTFVzeHl5NEc2VVpETFFuVVBGSFNPUXZhRGY1cERtT2UzOWpJLVV1cEhxRTlkYVY4czBn?oc=5",
-          "date": "2026-12-04T08:30:00.000Z",
-          "brand": "Barilla"
-        }
-      ]
-    },
-    {
       "name": "De Cecco",
-      "mentions": 5,
+      "mentions": 4,
       "socialMentions": 0,
-      "totalMentions": 5,
-      "shareOfVoice": 11.9,
+      "totalMentions": 4,
+      "shareOfVoice": 8.7,
       "posts": [
         {
           "type": "news",
@@ -946,14 +986,6 @@
           "source": "NON SOLO FLAMINIA",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWkxMjBPWXY2aXByQ1ZRd3FnZy1QLWJ3TC1FVjlqVnplcEFYX1FkV0RHRG1DRS0tOXZjY3g5V1dBc1JZVTRlV0R0Z3BFdzdObV92UG5GbjBQcGRmZmFQMEFwY0lrcjhVMVhnYmwwSzR1TnBCS19TRTYzVzEzX2lpUlJQcXZVbmloM1o3S3ZXU2lSWmVvOHVVaXltNmVuMG9wSkN6WTVtWXFabEpHc3JNTmFBM3lFdGtjYU5pTmdfTEQtMm1GVmJ2VVgzQjNfOWZ4?oc=5",
           "date": "2026-12-03T12:49:25.000Z",
-          "brand": "De Cecco"
-        },
-        {
-          "type": "news",
-          "title": "I 40 anni del Centro, una festa per guardare all’Abruzzo che sarà - il Centro",
-          "source": "IL CENTRO",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjd3cWM2U3RyUFpua3VMNHM5YWFFSzJJMWZNVmpibXRxNjVYWGtqX0E5ZXRoWDhPRnRJTEd4d1p5RnJfaDRKS0lLVXZTUG9Takp2TjZ4UmdPYXNkSF9XWGFvY051NzREeWpYblFzN08tWUxXWmpuNC1vYkpxX19FTzZvQkV1QzdJR1RGeFFGXy1fWWZfcWRZV0ZoTlFiTHN0M3gzQnd2aEE3dE81NnBhMmI0UQ?oc=5",
-          "date": "2026-12-01T00:59:39.000Z",
           "brand": "De Cecco"
         },
         {
@@ -987,7 +1019,7 @@
       "mentions": 2,
       "socialMentions": 0,
       "totalMentions": 2,
-      "shareOfVoice": 4.8,
+      "shareOfVoice": 4.3,
       "posts": [
         {
           "type": "news",
@@ -1012,7 +1044,7 @@
       "mentions": 1,
       "socialMentions": 0,
       "totalMentions": 1,
-      "shareOfVoice": 2.4,
+      "shareOfVoice": 2.2,
       "posts": [
         {
           "type": "news",
